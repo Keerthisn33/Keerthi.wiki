@@ -4,7 +4,7 @@
 1. Sabiha            Azad Nagar , Shiggaon
 1. Sujal Shah        Diwanji Galli, Nipani
 
-
+![](https://github.com/Keerthisn33/Keerthi/blob/main/1640839633552%20-%20Copy.jpg?raw=true)
 HOBBIES/INTERESTS
 1. Keerthi- Drawing,Baking
 1. Preetham- Playing Games,Watching Anime
